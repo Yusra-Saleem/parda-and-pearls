@@ -13,7 +13,7 @@ export default function JournalPage() {
   return (
     <div className="bg-silk-ivory">
       <section className="border-b border-limestone bg-parchment/50 py-12 md:py-16">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10">
+        <div className="site-container">
           <p className="text-[11.5px] font-semibold tracking-[0.12em] uppercase text-champagne mb-1.5">
             Helpful Notes
           </p>
@@ -23,7 +23,7 @@ export default function JournalPage() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 divide-y divide-limestone">
+      <div className="site-container divide-y divide-limestone">
         {GUIDE_ARTICLES.map((article, idx) => (
           <article
             key={article.slug}

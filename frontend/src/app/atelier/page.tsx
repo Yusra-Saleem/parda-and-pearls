@@ -14,7 +14,7 @@ export default function AtelierPage() {
   return (
     <div className="bg-silk-ivory">
       <section className="border-b border-limestone py-12 md:py-16">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="site-container grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-6 space-y-3.5">
             <p className="text-[11.5px] font-semibold tracking-[0.12em] uppercase text-champagne">
               Our Fabrics
@@ -44,7 +44,7 @@ export default function AtelierPage() {
       <AppointmentSection />
 
       <section className="py-10 bg-oxblood-deep text-silk-ivory">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="site-container flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <p className="font-display text-[1.6rem] font-semibold">See all abayas</p>
           <Link
             href="/collections"

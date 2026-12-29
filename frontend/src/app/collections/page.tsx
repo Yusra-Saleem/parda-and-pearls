@@ -12,7 +12,7 @@ export default function CollectionsPage() {
   return (
     <Suspense
       fallback={
-        <div className="mx-auto max-w-[1440px] px-5 md:px-10 py-24 text-[12px] tracking-[0.22em] uppercase text-ink-subtle">
+        <div className="site-container py-24 text-[12px] tracking-[0.22em] uppercase text-ink-subtle">
           Loading collection archive...
         </div>
       }

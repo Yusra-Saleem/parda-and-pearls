@@ -33,7 +33,7 @@ export function CollectionsClient() {
   return (
     <div className="bg-silk-ivory min-h-[70vh]">
       <section className="border-b border-limestone bg-parchment/50">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 py-10 md:py-14">
+        <div className="site-container py-10 md:py-14">
           <p className="text-[11.5px] font-semibold tracking-[0.12em] uppercase text-champagne mb-1.5">
             Parda &amp; Pearls
           </p>
@@ -49,7 +49,7 @@ export function CollectionsClient() {
       </section>
 
       <section className="border-b border-limestone bg-silk-ivory sticky top-[64px] md:top-[72px] z-30">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 py-3 flex flex-wrap items-center justify-between gap-3">
+        <div className="site-container py-3 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-5 overflow-x-auto pb-0.5">
             {CATEGORIES.map((cat) => {
               const active = category === cat;
@@ -87,7 +87,7 @@ export function CollectionsClient() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 py-8 md:py-12">
+      <section className="site-container py-8 md:py-12">
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-x-3.5 gap-y-6 sm:gap-x-5 sm:gap-y-8 md:gap-x-6">
           {filtered.map((product, idx) => (
             <ProductCard

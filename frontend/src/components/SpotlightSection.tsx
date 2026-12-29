@@ -20,7 +20,7 @@ export function SpotlightSection() {
         03
       </span>
 
-      <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 py-11 md:py-14 lg:py-16">
+      <div className="relative z-10 site-container py-11 md:py-14 lg:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Left Typography */}
           <div className="lg:col-span-5 order-2 lg:order-1 space-y-4">

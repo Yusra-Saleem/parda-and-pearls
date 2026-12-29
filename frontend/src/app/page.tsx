@@ -21,7 +21,7 @@ export default function HomePage() {
 
       {/* 2. Luxury Deep-Maroon Ruled Value Strip (Replaces flat beige strip) */}
       <section className="bg-oxblood-deep text-silk-ivory border-b border-champagne-border/25">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-champagne-border/20">
+        <div className="site-container grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-champagne-border/20">
           {HIGHLIGHTS.map((item) => (
             <div
               key={item.num}
@@ -58,7 +58,7 @@ export default function HomePage() {
 
       {/* 6. Creative Asymmetric Style Gallery Mosaic (Rich Hover Effects) */}
       <section className="py-12 md:py-16 bg-silk-ivory border-b border-limestone">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10">
+        <div className="site-container">
           <div className="flex items-end justify-between gap-4 pb-5 border-b border-limestone mb-7">
             <div>
               <p className="text-[11px] font-semibold tracking-[0.12em] uppercase text-champagne mb-1 flex items-center gap-2">

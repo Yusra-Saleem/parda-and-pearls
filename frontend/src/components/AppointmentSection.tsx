@@ -11,7 +11,7 @@ export function AppointmentSection() {
 
   return (
     <section id="order" className="py-12 md:py-16 bg-parchment/75 border-t border-limestone">
-      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10">
+      <div className="site-container">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center">
           {/* Clean left editorial statement */}
           <div className="md:col-span-7 space-y-2.5">

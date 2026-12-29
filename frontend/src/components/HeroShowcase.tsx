@@ -36,7 +36,7 @@ export function HeroShowcase() {
       />
 
       {/* Minimal Left-Side Editorial Composition */}
-      <div className="relative z-10 mx-auto max-w-[1440px] px-5 sm:px-6 md:px-10 h-full flex flex-col justify-end lg:justify-center pb-9 sm:pb-12 lg:pb-0">
+      <div className="relative z-10 site-container h-full flex flex-col justify-end lg:justify-center pb-9 sm:pb-12 lg:pb-0">
         <div className="max-w-md lg:max-w-[490px] lg:pl-8 lg:border-l lg:border-champagne-soft/55">
           <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-champagne-soft mb-3">
             Parda &amp; Pearls

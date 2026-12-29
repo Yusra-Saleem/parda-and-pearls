@@ -18,7 +18,7 @@ export function SiteFooter() {
 
   return (
     <footer className="bg-[#1D0208] text-silk-ivory border-t border-champagne-border/30 overflow-hidden">
-      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 pt-14 md:pt-18 pb-8">
+      <div className="site-container pt-14 md:pt-18 pb-8">
         {/* Top couture header row */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-champagne-border/20">
           <div className="lg:col-span-5 flex flex-col items-start gap-4">

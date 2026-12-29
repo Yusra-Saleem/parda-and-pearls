@@ -38,7 +38,7 @@ export function SiteHeader() {
   return (
     <>
       <div className="bg-oxblood-deep text-champagne-soft border-b border-champagne-border/20">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 h-8 flex items-center justify-between text-[11.5px] tracking-[0.03em]">
+        <div className="site-container h-8 flex items-center justify-between text-[11.5px] tracking-[0.03em]">
           <span className="truncate">Made in Pakistan · Order via WhatsApp</span>
           <a
             href={generalWaUrl}
@@ -54,7 +54,7 @@ export function SiteHeader() {
 
       <header className="sticky top-0 z-40 w-full bg-silk-ivory/98 backdrop-blur-sm border-b border-limestone text-ink">
         <div
-          className={`mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 grid grid-cols-[auto_1fr_auto] lg:grid-cols-[1fr_auto_1fr] items-center gap-3 md:gap-4 transition-all duration-200 ${
+          className={`site-container grid grid-cols-[auto_1fr_auto] lg:grid-cols-[1fr_auto_1fr] items-center gap-3 md:gap-4 transition-all duration-200 ${
             scrolled ? "h-[64px] md:h-[72px]" : "h-[70px] md:h-[82px]"
           }`}
         >

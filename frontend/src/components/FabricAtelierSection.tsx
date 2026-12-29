@@ -40,7 +40,7 @@ const SWATCHES = [
 export function FabricAtelierSection() {
   return (
     <section className="py-11 md:py-14 bg-parchment border-y border-limestone">
-      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10">
+      <div className="site-container">
         <div className="flex items-end justify-between gap-4 pb-5 border-b border-ink/15">
           <div>
             <p className="text-[11px] font-semibold tracking-[0.12em] uppercase text-oxblood mb-1 flex items-center gap-2">

@@ -23,7 +23,7 @@ export function HomeCollectionGrid() {
       id="abayas"
       className="py-10 md:py-14 border-b border-limestone bg-silk-ivory overflow-x-clip"
     >
-      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10">
+      <div className="site-container">
         {/* Compact Editorial Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-5 border-b border-limestone">
           <div>

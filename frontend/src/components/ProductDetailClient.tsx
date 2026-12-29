@@ -28,7 +28,7 @@ export function ProductDetailClient({ product, related }: ProductDetailClientPro
   return (
     <div className="bg-silk-ivory pb-20 lg:pb-0">
       <div className="border-b border-limestone">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 h-11 flex items-center gap-2.5 text-[12.5px] font-medium text-ink-subtle">
+        <div className="site-container h-11 flex items-center gap-2.5 text-[12.5px] font-medium text-ink-subtle">
           <Link href="/" className="hover:text-oxblood transition-colors">
             Home
           </Link>
@@ -41,7 +41,7 @@ export function ProductDetailClient({ product, related }: ProductDetailClientPro
         </div>
       </div>
 
-      <section className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 py-8 md:py-12">
+      <section className="site-container py-8 md:py-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-start">
           {/* Photography */}
           <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-12 gap-4">
@@ -178,7 +178,7 @@ export function ProductDetailClient({ product, related }: ProductDetailClientPro
       </section>
 
       <section className="border-t border-limestone py-12 md:py-16 bg-parchment/40">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10">
+        <div className="site-container">
           <h2 className="font-display text-[1.75rem] md:text-[2.2rem] font-semibold text-ink mb-7">
             More to See
           </h2>
