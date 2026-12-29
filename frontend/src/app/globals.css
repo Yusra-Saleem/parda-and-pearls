@@ -1,0 +1,240 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-silk-ivory: #f9f6f0;
+  --color-parchment: #f1ebe1;
+  --color-stone: #e6ddd0;
+  --color-limestone: #d6cab9;
+  --color-oxblood: #3d0814;
+  --color-oxblood-mid: #560f20;
+  --color-oxblood-deep: #26030b;
+  --color-champagne: #8a6829;
+  --color-champagne-border: #c5a15a;
+  --color-champagne-soft: #e6cd93;
+  --color-pearl: #fcfaf6;
+  --color-ink: #1b1213;
+  --color-ink-muted: #433537;
+  --color-ink-subtle: #5f5052;
+
+  --font-display: var(--font-lora), "Lora", Georgia, serif;
+  --font-sans: var(--font-dm-sans), "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius-none: 0px;
+}
+
+:root {
+  color-scheme: light;
+  --silk-ivory: #f9f6f0;
+  --parchment: #f1ebe1;
+  --limestone: #d6cab9;
+  --oxblood: #3d0814;
+  --oxblood-deep: #26030b;
+  --champagne: #8a6829;
+  --champagne-soft: #e6cd93;
+  --ink: #1b1213;
+  --ink-muted: #433537;
+  --ink-subtle: #5f5052;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--silk-ivory);
+  color: var(--ink);
+  font-size: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--silk-ivory);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--oxblood);
+  color: var(--silk-ivory);
+}
+
+/* Crisp HD rendering for extracted brand logo images */
+.hd-logo {
+  image-rendering: -webkit-optimize-contrast;
+}
+
+/* Native <dialog> scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: 100vw;
+  max-height: 100dvh;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(24, 4, 9, 0.52);
+}
+
+dialog.atelier-drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(100vw, 430px);
+  height: 100dvh;
+  background: var(--silk-ivory);
+  color: var(--ink);
+  border-left: 1px solid var(--limestone);
+  transition:
+    translate 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease,
+    display 0.28s,
+    overlay 0.28s;
+  transition-behavior: allow-discrete;
+}
+
+dialog.atelier-drawer[open] {
+  display: flex;
+  flex-direction: column;
+  translate: 0 0;
+  opacity: 1;
+}
+
+@starting-style {
+  dialog.atelier-drawer[open] {
+    translate: 100% 0;
+    opacity: 0.5;
+  }
+}
+
+dialog.atelier-drawer:not([open]) {
+  translate: 100% 0;
+  opacity: 0;
+}
+
+dialog.atelier-modal {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(94vw, 860px);
+  max-height: 92dvh;
+  background: var(--silk-ivory);
+  color: var(--ink);
+  border: 1px solid var(--limestone);
+  transition:
+    opacity 0.22s ease,
+    scale 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    display 0.24s,
+    overlay 0.24s;
+  transition-behavior: allow-discrete;
+}
+
+dialog.atelier-modal[open] {
+  display: block;
+  opacity: 1;
+  scale: 1;
+}
+
+@starting-style {
+  dialog.atelier-modal[open] {
+    opacity: 0;
+    scale: 0.985;
+  }
+}
+
+/* Compact centered luxury search panel */
+dialog.atelier-search {
+  position: fixed;
+  inset: 10vh 0 auto 0;
+  margin: 0 auto;
+  width: min(92vw, 760px);
+  max-height: 82dvh;
+  background: var(--silk-ivory);
+  color: var(--ink);
+  border: 1px solid var(--limestone);
+  transition:
+    translate 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.2s ease,
+    display 0.24s,
+    overlay 0.24s;
+  transition-behavior: allow-discrete;
+}
+
+dialog.atelier-search[open] {
+  display: block;
+  translate: 0 0;
+  opacity: 1;
+}
+
+@starting-style {
+  dialog.atelier-search[open] {
+    translate: 0 -14px;
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.atelier-drawer,
+  dialog.atelier-modal,
+  dialog.atelier-search {
+    transition-duration: 0.01s;
+    translate: 0 0 !important;
+    scale: 1 !important;
+  }
+}
+
+.lookbook-track {
+  scrollbar-width: thin;
+  scrollbar-color: var(--limestone) transparent;
+}
+.lookbook-track::-webkit-scrollbar {
+  height: 3px;
+}
+.lookbook-track::-webkit-scrollbar-track {
+  background: transparent;
+}
+.lookbook-track::-webkit-scrollbar-thumb {
+  background: var(--limestone);
+}
+
+.hairline-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding-bottom: 0.18rem;
+}
+
+.hairline-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform-origin: left;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hairline-link:hover::after {
+  transform: scaleX(0.42);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--oxblood);
+  outline-offset: 2px;
+}

@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js build output
+.next/
+**/.next/
+out/
+**/out/
+
+# Playwright temporary artifacts
+.playwright-mcp/
+
+# Misc & OS
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env*.local
